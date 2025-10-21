@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Halaman Baru — Modern Landing</title>
+  <meta name="description" content="Halaman landing modern tema bebas — hero, fitur, galeri, dan kontak." />
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#9aa4b2; --accent:#ffb86b; --glass: rgba(255,255,255,0.04);
+      --maxw:1100px; --radius:14px;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background: radial-gradient(1200px 600px at 10% 10%, rgba(255,184,107,0.04), transparent), var(--bg);
+      color:#e6eef6; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+    }
+    .wrap{max-width:var(--maxw); margin:48px auto; padding:28px;}
+
+    /* navbar */
+    header{display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:28px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#ff7b7b);display:flex;align-items:center;justify-content:center;font-weight:700}
+    nav{display:flex; gap:14px; align-items:center}
+    a.btn{padding:8px 14px;border-radius:10px;text-decoration:none;color:inherit;font-weight:600}
+    a.cta{background:linear-gradient(90deg,var(--accent),#ff7b7b); color:#08131a}
+
+    /* hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:28px;border-radius:var(--radius);backdrop-filter: blur(6px)}
+    .title{font-size:28px;margin:0 0 10px}
+    .lead{color:var(--muted); margin:0 0 18px}
+    .actions{display:flex;gap:12px}
+    .card{background:var(--card); padding:18px; border-radius:12px; box-shadow: 0 6px 20px rgba(2,6,23,0.6);}
+
+    /* features */
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+    .feature{padding:14px;border-radius:12px;background:var(--glass);border:1px solid rgba(255,255,255,0.03)}
+    .feature h4{margin:0 0 8px}
+    .feature p{margin:0;color:var(--muted);font-size:14px}
+
+    /* gallery */
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+    .tile{height:120px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));border:1px dashed rgba(255,255,255,0.03)}
+
+    /* footer/contact */
+    footer{display:flex;margin-top:28px;gap:18px}
+    .contact form{display:flex;flex-direction:column;gap:10px}
+    input, textarea{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px;border-radius:8px;color:inherit}
+    textarea{min-height:100px}
+
+    /* responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+      header{flex-direction:column;align-items:flex-start}
+    }
+    @media (max-width:520px){
+      .gallery{grid-template-columns:1fr}
+      .features{grid-template-columns:1fr}
+      .card{padding:12px}
+    }
+
+    /* small utils */
+    .muted{color:var(--muted)}
+    .kbd{background:rgba(255,255,255,0.03);padding:6px 8px;border-radius:6px;font-weight:700}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">NL</div>
+        <div>
+          <div style="font-weight:700">Nova Landing</div>
+          <div style="font-size:12px;color:var(--muted)">Tema bebas — contoh halaman modern</div>
+        </div>
+      </div>
+      <nav>
+        <a class="btn" href="#fitur">Fitur</a>
+        <a class="btn" href="#galeri">Galeri</a>
+        <a class="btn" href="#kontak">Kontak</a>
+        <a class="btn cta" href="#">Get Started</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1 class="title">Buat sesuatu yang menarik.<br /><span style="color:var(--accent)">Sederhana. Cepat. Modern.</span></h1>
+          <p class="lead">Halaman ini dibuat sebagai contoh tema bebas—cocok untuk portofolio, produk kecil, atau landing page sederhana. Kamu bisa mengganti teks, gambar, dan warna sesuka hati.</p>
+
+          <div class="card">
+            <p style="margin:0 0 8px"><strong>Mengapa memilih tema ini?</strong></p>
+            <div class="features" style="margin-top:8px">
+              <div class="feature"><h4>Responsif</h4><p>Dirancang agar rapi di layar ponsel dan desktop.</p></div>
+              <div class="feature"><h4>Ringan</h4><p>Tidak menggunakan library eksternal, mudah dimodifikasi.</p></div>
+              <div class="feature"><h4>Estetis</h4><p>Skema warna gelap modern dengan aksen hangat.</p></div>
+            </div>
+          </div>
+
+          <div style="margin-top:16px;display:flex;gap:10px" class="actions">
+            <a class="btn cta" href="#kontak">Hubungi Kami</a>
+            <a class="btn" href="#galeri">Lihat Galeri</a>
+          </div>
+        </div>
+
+        <aside>
+          <div style="padding:18px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);">
+            <h3 style="margin:0 0 8px">Highlight</h3>
+            <p class="muted" style="margin:0 0 12px">Ringkasan singkat fitur halaman ini.</p>
+            <ul style="margin:0 0 12px;padding-left:18px;color:var(--muted)">
+              <li>Hero responsif</li>
+              <li>Grid fitur & galeri</li>
+              <li>Form kontak sederhana</li>
+            </ul>
+            <div style="display:flex;gap:8px">
+              <div class="kbd">v1.0</div>
+              <div class="kbd">dark</div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="fitur">
+        <h2 style="margin-top:28px">Fitur Unggulan</h2>
+        <p class="muted">Beberapa fitur dasar yang disertakan sebagai contoh.</p>
+        <div class="features">
+          <div class="feature"><h4>Desain Minimal</h4><p>Fokus pada konten dengan tata letak bersih dan navigasi mudah.</p></div>
+          <div class="feature"><h4>Modular</h4><p>Mudah dipecah menjadi komponen saat dikembangkan lebih lanjut.</p></div>
+          <div class="feature"><h4>Privasi</h4><p>Tanpa tracker eksternal — cocok untuk demo dan portofolio pribadi.</p></div>
+        </div>
+      </section>
+
+      <section id="galeri">
+        <h2 style="margin-top:26px">Galeri Contoh</h2>
+        <p class="muted">Placeholder gambar — ganti dengan visual proyekmu.</p>
+        <div class="gallery">
+          <div class="tile">Gambar 1</div>
+          <div class="tile">Gambar 2</div>
+          <div class="tile">Gambar 3</div>
+          <div class="tile">Gambar 4</div>
+          <div class="tile">Gambar 5</div>
+          <div class="tile">Gambar 6</div>
+        </div>
+      </section>
+
+      <section id="kontak">
+        <h2 style="margin-top:26px">Kontak</h2>
+        <div style="display:grid;grid-template-columns:1fr 360px;gap:18px;margin-top:10px">
+          <div class="card">
+            <p class="muted">Kirim pesan singkat jika kamu ingin kolaborasi atau meminta desain kustom.</p>
+            <form class="contact" onsubmit="event.preventDefault();alert('Pesan terkirim (demo)')">
+              <input type="text" placeholder="Nama" required />
+              <input type="email" placeholder="Email" required />
+              <textarea placeholder="Tulis pesan..." required></textarea>
+              <button type="submit" class="btn cta" style="border:none;cursor:pointer">Kirim</button>
+            </form>
+          </div>
+
+          <div class="card">
+            <h4 style="margin:0 0 8px">Informasi</h4>
+            <p class="muted" style="margin:0 0 12px">Alamat kantor contoh dan jam operasional.</p>
+            <p style="margin:0 0 6px"><strong>Alamat:</strong><br/>Jalan Contoh No. 123, Jakarta</p>
+            <p style="margin:0"><strong>Jam:</strong><br/>Senin - Jumat, 09:00 - 17:00</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div class="muted">© 2025 Nova Landing • Tema Bebas</div>
+      <div style="margin-left:auto" class="muted">Dibuat dengan ♥ oleh kamu</div>
+    </footer>
+  </div>
+  <script>
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const href = a.getAttribute('href');
+        if(href.length>1){
+          const el = document.querySelector(href);
+          if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth', block:'start'}); }
+        }
+      })
+    })
+  </script>
+</body>
+</html>
